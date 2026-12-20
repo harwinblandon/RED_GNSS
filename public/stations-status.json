@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-19T12:15:52+00:00",
+ "generated": "2026-12-20T12:23:56+00:00",
  "source": "https://ccg.igac.gov.co/api/rinex",
  "stations": {
   "ABAD": {
-   "lastDate": "2026-12-16",
-   "files": 3618
+   "lastDate": "2026-12-17",
+   "files": 3623
   },
   "ABCC": {
    "lastDate": "2026-12-12",
@@ -15,16 +15,16 @@
    "files": 12795
   },
   "ACAN": {
-   "lastDate": "2026-12-16",
-   "files": 1917
+   "lastDate": "2026-12-17",
+   "files": 1922
   },
   "ACAR": {
-   "lastDate": "2026-12-16",
-   "files": 1221
+   "lastDate": "2026-12-17",
+   "files": 1226
   },
   "ACDZ": {
-   "lastDate": "2026-12-16",
-   "files": 5602
+   "lastDate": "2026-12-17",
+   "files": 5607
   },
   "AEBS": {
    "lastDate": "2026-10-30",
@@ -39,12 +39,12 @@
    "files": 7153
   },
   "AEFO": {
-   "lastDate": "2026-12-16",
-   "files": 8900
+   "lastDate": "2026-12-17",
+   "files": 8905
   },
   "AEGU": {
-   "lastDate": "2026-12-16",
-   "files": 11792
+   "lastDate": "2026-12-17",
+   "files": 11797
   },
   "AEMO": {
    "lastDate": "2026-10-28",
@@ -55,8 +55,8 @@
    "files": 3120
   },
   "AEP2": {
-   "lastDate": "2026-12-16",
-   "files": 1720
+   "lastDate": "2026-12-17",
+   "files": 1724
   },
   "AEPA": {
    "lastDate": "2026-10-26",
@@ -67,72 +67,72 @@
    "files": 6236
   },
   "AGAB": {
-   "lastDate": "2026-12-16",
-   "files": 10249
+   "lastDate": "2026-12-17",
+   "files": 10254
   },
   "AGBO": {
-   "lastDate": "2026-12-16",
-   "files": 5244
+   "lastDate": "2026-12-17",
+   "files": 5249
   },
   "AGCA": {
-   "lastDate": "2026-12-16",
-   "files": 16079
+   "lastDate": "2026-12-17",
+   "files": 16084
   },
   "ALBE": {
-   "lastDate": "2026-12-16",
-   "files": 16320
+   "lastDate": "2026-12-17",
+   "files": 16325
   },
   "APTO": {
-   "lastDate": "2026-12-16",
-   "files": 16649
+   "lastDate": "2026-12-17",
+   "files": 16654
   },
   "ARCA": {
-   "lastDate": "2026-12-11",
-   "files": 21081
+   "lastDate": "2026-12-17",
+   "files": 21086
   },
   "ARIC": {
-   "lastDate": "2026-12-16",
-   "files": 3779
+   "lastDate": "2026-12-17",
+   "files": 3784
   },
   "ARIP": {
-   "lastDate": "2026-12-16",
-   "files": 4319
+   "lastDate": "2026-12-17",
+   "files": 4324
   },
   "ASTR": {
    "lastDate": "2026-12-11",
    "files": 4631
   },
   "AYAP": {
-   "lastDate": "2026-12-16",
-   "files": 4271
+   "lastDate": "2026-12-17",
+   "files": 4276
   },
   "BACO": {
    "lastDate": "2026-10-30",
    "files": 4909
   },
   "BADO": {
-   "lastDate": "2026-12-16",
-   "files": 1771
+   "lastDate": "2026-12-17",
+   "files": 1776
   },
   "BAMI": {
    "lastDate": "2026-12-03",
    "files": 1304
   },
   "BECE": {
-   "lastDate": "2026-12-16",
-   "files": 13343
+   "lastDate": "2026-12-17",
+   "files": 13348
   },
   "BEJA": {
-   "lastDate": "2026-12-16",
-   "files": 18362
+   "lastDate": "2026-12-17",
+   "files": 18367
   },
   "BERR": {
    "lastDate": "2026-10-15",
    "files": 15741
   },
   "BETE": {
-   "lastDate": "2026-12-16",
-   "files": 4145
+   "lastDate": "2026-12-17",
+   "files": 4150
   },
   "BNGA": {
    "lastDate": "2026-10-07",
@@ -143,44 +143,44 @@
    "files": 2111
   },
   "BOGA": {
-   "lastDate": "2026-12-16",
-   "files": 29824
+   "lastDate": "2026-12-17",
+   "files": 29829
   },
   "BQLA": {
    "lastDate": "2026-11-21",
    "files": 17438
   },
   "BUEN": {
-   "lastDate": "2026-12-16",
-   "files": 23257
+   "lastDate": "2026-12-17",
+   "files": 23262
   },
   "CALI": {
-   "lastDate": "2026-12-16",
-   "files": 26622
+   "lastDate": "2026-12-17",
+   "files": 26627
   },
   "CAPI": {
    "lastDate": "2026-07-15",
    "files": 3183
   },
   "CART": {
-   "lastDate": "2026-12-16",
-   "files": 16757
+   "lastDate": "2026-12-17",
+   "files": 16762
   },
   "CASI": {
-   "lastDate": "2026-12-16",
-   "files": 13377
+   "lastDate": "2026-12-17",
+   "files": 13382
   },
   "CBYA": {
    "lastDate": "2026-12-09",
    "files": 3488
   },
   "CCHA": {
-   "lastDate": "2026-12-04",
-   "files": 5213
+   "lastDate": "2026-12-17",
+   "files": 5218
   },
   "CHRL": {
-   "lastDate": "2026-12-16",
-   "files": 4221
+   "lastDate": "2026-12-17",
+   "files": 4226
   },
   "CHVL": {
    "lastDate": "2026-12-16",
@@ -191,68 +191,68 @@
    "files": 5277
   },
   "CMBI": {
-   "lastDate": "2026-12-16",
-   "files": 7642
+   "lastDate": "2026-12-17",
+   "files": 7647
   },
   "CMNI": {
-   "lastDate": "2026-12-16",
-   "files": 8189
+   "lastDate": "2026-12-17",
+   "files": 8194
   },
   "CPAS": {
    "lastDate": "2026-12-16",
    "files": 6098
   },
   "CRRU": {
-   "lastDate": "2026-12-04",
-   "files": 5024
+   "lastDate": "2026-12-17",
+   "files": 5029
   },
   "CUCU": {
-   "lastDate": "2026-12-16",
-   "files": 24025
+   "lastDate": "2026-12-17",
+   "files": 24030
   },
   "DAGA": {
    "lastDate": "2026-12-02",
    "files": 4182
   },
   "DIBU": {
-   "lastDate": "2026-12-16",
-   "files": 3608
+   "lastDate": "2026-12-17",
+   "files": 3613
   },
   "DICA": {
    "lastDate": "2026-11-01",
    "files": 7458
   },
   "DIST": {
-   "lastDate": "2026-12-16",
-   "files": 3266
+   "lastDate": "2026-12-17",
+   "files": 3271
   },
   "DORA": {
    "lastDate": "2026-10-07",
    "files": 23993
   },
   "EBPT": {
-   "lastDate": "2026-12-16",
-   "files": 10824
+   "lastDate": "2026-12-17",
+   "files": 10829
   },
   "FIDE": {
    "lastDate": "2026-12-02",
    "files": 3178
   },
   "FLRN": {
-   "lastDate": "2026-12-16",
-   "files": 3526
+   "lastDate": "2026-12-17",
+   "files": 3531
   },
   "FQNE": {
-   "lastDate": "2026-12-16",
-   "files": 18088
+   "lastDate": "2026-12-17",
+   "files": 18093
   },
   "GARA": {
-   "lastDate": "2026-12-16",
-   "files": 21914
+   "lastDate": "2026-12-17",
+   "files": 21919
   },
   "GGUE": {
-   "lastDate": "2026-12-16",
-   "files": 9645
+   "lastDate": "2026-12-17",
+   "files": 9650
   },
   "GNDA": {
    "lastDate": "2026-11-21",
@@ -271,12 +271,12 @@
    "files": 4095
   },
   "IBAG": {
-   "lastDate": "2026-12-16",
-   "files": 22683
+   "lastDate": "2026-12-17",
+   "files": 22688
   },
   "IGAC": {
-   "lastDate": "2026-12-16",
-   "files": 4363
+   "lastDate": "2026-12-17",
+   "files": 4368
   },
   "INOB": {
    "lastDate": "2026-12-16",
@@ -295,44 +295,44 @@
    "files": 3495
   },
   "ISTM": {
-   "lastDate": "2026-12-16",
-   "files": 4129
+   "lastDate": "2026-12-17",
+   "files": 4134
   },
   "JURA": {
-   "lastDate": "2026-12-16",
-   "files": 1692
+   "lastDate": "2026-12-17",
+   "files": 1697
   },
   "LEGU": {
-   "lastDate": "2026-12-04",
-   "files": 4155
+   "lastDate": "2026-12-17",
+   "files": 4160
   },
   "LEMA": {
-   "lastDate": "2026-12-04",
-   "files": 793
+   "lastDate": "2026-12-17",
+   "files": 798
   },
   "LIPA": {
-   "lastDate": "2026-12-16",
-   "files": 7595
+   "lastDate": "2026-12-17",
+   "files": 7600
   },
   "LPDR": {
-   "lastDate": "2026-12-16",
-   "files": 3008
+   "lastDate": "2026-12-17",
+   "files": 3013
   },
   "MAIC": {
-   "lastDate": "2026-12-16",
-   "files": 3828
+   "lastDate": "2026-12-17",
+   "files": 3833
   },
   "MEDE": {
-   "lastDate": "2026-12-16",
-   "files": 25333
+   "lastDate": "2026-12-17",
+   "files": 25338
   },
   "MFLO": {
-   "lastDate": "2026-12-04",
-   "files": 5042
+   "lastDate": "2026-12-17",
+   "files": 5047
   },
   "MGUI": {
-   "lastDate": "2026-12-16",
-   "files": 5803
+   "lastDate": "2026-12-17",
+   "files": 5808
   },
   "MILN": {
    "lastDate": "2026-12-11",
@@ -343,12 +343,12 @@
    "files": 2097
   },
   "MJGL": {
-   "lastDate": "2026-12-16",
-   "files": 9795
+   "lastDate": "2026-12-17",
+   "files": 9800
   },
   "MLGS": {
-   "lastDate": "2026-12-16",
-   "files": 5520
+   "lastDate": "2026-12-17",
+   "files": 5525
   },
   "MORA": {
    "lastDate": "2026-10-26",
@@ -363,28 +363,28 @@
    "files": 6548
   },
   "MURI": {
-   "lastDate": "2026-12-16",
-   "files": 1812
+   "lastDate": "2026-12-17",
+   "files": 1822
   },
   "MUTT": {
-   "lastDate": "2026-12-16",
-   "files": 3398
+   "lastDate": "2026-12-17",
+   "files": 3403
   },
   "NECI": {
-   "lastDate": "2026-12-16",
-   "files": 5015
+   "lastDate": "2026-12-17",
+   "files": 5025
   },
   "NECL": {
-   "lastDate": "2026-12-16",
-   "files": 1853
+   "lastDate": "2026-12-17",
+   "files": 1863
   },
   "NEVA": {
-   "lastDate": "2026-12-16",
-   "files": 22352
+   "lastDate": "2026-12-17",
+   "files": 22357
   },
   "NZTH": {
-   "lastDate": "2026-12-16",
-   "files": 1762
+   "lastDate": "2026-12-17",
+   "files": 1767
   },
   "OCEL": {
    "lastDate": "2026-09-23",
@@ -395,36 +395,36 @@
    "files": 1221
   },
   "ORCU": {
-   "lastDate": "2026-12-16",
-   "files": 1607
+   "lastDate": "2026-12-17",
+   "files": 1612
   },
   "ORIT": {
    "lastDate": "2026-12-14",
    "files": 5226
   },
   "OVJA": {
-   "lastDate": "2026-12-16",
-   "files": 2392
+   "lastDate": "2026-12-17",
+   "files": 2397
   },
   "OVSC": {
    "lastDate": "2026-12-16",
    "files": 7082
   },
   "P4VI": {
-   "lastDate": "2026-12-16",
-   "files": 5356
+   "lastDate": "2026-12-17",
+   "files": 5361
   },
   "PAL2": {
    "lastDate": "2026-11-06",
    "files": 6794
   },
   "PAMP": {
-   "lastDate": "2026-12-16",
-   "files": 19321
+   "lastDate": "2026-12-17",
+   "files": 19326
   },
   "PAPU": {
-   "lastDate": "2026-12-16",
-   "files": 1382
+   "lastDate": "2026-12-17",
+   "files": 1392
   },
   "PASI": {
    "lastDate": "2026-11-07",
@@ -435,116 +435,116 @@
    "files": 4703
   },
   "PBYA": {
-   "lastDate": "2026-12-16",
-   "files": 3621
+   "lastDate": "2026-12-17",
+   "files": 3626
   },
   "PERA": {
-   "lastDate": "2026-12-16",
-   "files": 18580
+   "lastDate": "2026-12-17",
+   "files": 18585
   },
   "PGUZ": {
-   "lastDate": "2026-12-16",
-   "files": 8821
+   "lastDate": "2026-12-17",
+   "files": 8826
   },
   "PIVI": {
-   "lastDate": "2026-12-16",
-   "files": 2664
+   "lastDate": "2026-12-17",
+   "files": 2669
   },
   "PLCO": {
    "lastDate": "2026-11-30",
    "files": 3826
   },
   "PLTA": {
-   "lastDate": "2026-12-16",
-   "files": 4948
+   "lastDate": "2026-12-17",
+   "files": 4953
   },
   "PLTR": {
    "lastDate": "2026-12-16",
    "files": 5836
   },
   "POPA": {
-   "lastDate": "2026-12-16",
-   "files": 21800
+   "lastDate": "2026-12-17",
+   "files": 21805
   },
   "POSP": {
-   "lastDate": "2026-12-16",
-   "files": 5083
+   "lastDate": "2026-12-17",
+   "files": 5093
   },
   "PRIC": {
-   "lastDate": "2026-12-16",
-   "files": 5593
+   "lastDate": "2026-12-17",
+   "files": 5598
   },
   "PRVA": {
-   "lastDate": "2026-12-16",
-   "files": 10320
+   "lastDate": "2026-12-17",
+   "files": 10325
   },
   "PSTO": {
-   "lastDate": "2026-12-16",
-   "files": 26079
+   "lastDate": "2026-12-17",
+   "files": 26084
   },
   "PTIA": {
    "lastDate": "2026-09-02",
    "files": 7243
   },
   "PTRI": {
-   "lastDate": "2026-12-16",
-   "files": 5484
+   "lastDate": "2026-12-17",
+   "files": 5489
   },
   "PUBE": {
    "lastDate": "2026-10-20",
    "files": 2479
   },
   "PUFI": {
-   "lastDate": "2026-12-16",
-   "files": 3653
+   "lastDate": "2026-12-17",
+   "files": 3658
   },
   "PULL": {
-   "lastDate": "2026-12-16",
-   "files": 6265
+   "lastDate": "2026-12-17",
+   "files": 6270
   },
   "PUNR": {
-   "lastDate": "2026-12-16",
-   "files": 3458
+   "lastDate": "2026-12-17",
+   "files": 3463
   },
   "PURO": {
-   "lastDate": "2026-12-16",
-   "files": 4482
+   "lastDate": "2026-12-17",
+   "files": 4492
   },
   "QBDO": {
-   "lastDate": "2026-12-16",
-   "files": 4078
+   "lastDate": "2026-12-17",
+   "files": 4083
   },
   "QUIL": {
    "lastDate": "2026-12-14",
    "files": 2287
   },
   "RIOH": {
-   "lastDate": "2026-12-16",
-   "files": 8453
+   "lastDate": "2026-12-17",
+   "files": 8458
   },
   "RSLA": {
-   "lastDate": "2026-12-16",
-   "files": 8777
+   "lastDate": "2026-12-17",
+   "files": 8782
   },
   "SAFE": {
-   "lastDate": "2026-12-16",
-   "files": 1237
+   "lastDate": "2026-12-17",
+   "files": 1242
   },
   "SAMA": {
-   "lastDate": "2026-12-16",
-   "files": 26932
+   "lastDate": "2026-12-17",
+   "files": 26937
   },
   "SARO": {
-   "lastDate": "2026-12-16",
-   "files": 8231
+   "lastDate": "2026-12-17",
+   "files": 8236
   },
   "SDTA": {
-   "lastDate": "2026-12-16",
-   "files": 10736
+   "lastDate": "2026-12-17",
+   "files": 10741
   },
   "SDTO": {
-   "lastDate": "2026-12-16",
-   "files": 3704
+   "lastDate": "2026-12-17",
+   "files": 3709
   },
   "SEL1": {
    "lastDate": "2026-12-16",
@@ -559,60 +559,60 @@
    "files": 4914
   },
   "SILP": {
-   "lastDate": "2026-12-16",
-   "files": 11136
+   "lastDate": "2026-12-17",
+   "files": 11141
   },
   "SINC": {
-   "lastDate": "2026-12-16",
-   "files": 21694
+   "lastDate": "2026-12-17",
+   "files": 21699
   },
   "SIPI": {
    "lastDate": "2026-08-09",
    "files": 1250
   },
   "SJFR": {
-   "lastDate": "2026-12-16",
-   "files": 4448
+   "lastDate": "2026-12-17",
+   "files": 4453
   },
   "SJGM": {
-   "lastDate": "2026-12-16",
-   "files": 1393
+   "lastDate": "2026-12-17",
+   "files": 1403
   },
   "SJGU": {
    "lastDate": "2026-11-27",
    "files": 6207
   },
   "SJNE": {
-   "lastDate": "2026-12-16",
-   "files": 11024
+   "lastDate": "2026-12-17",
+   "files": 11029
   },
   "SLCB": {
-   "lastDate": "2026-12-16",
-   "files": 6731
+   "lastDate": "2026-12-17",
+   "files": 6736
   },
   "SLTA": {
    "lastDate": "2026-11-28",
    "files": 4874
   },
   "SNSN": {
-   "lastDate": "2026-12-16",
-   "files": 17459
+   "lastDate": "2026-12-17",
+   "files": 17464
   },
   "SOCB": {
-   "lastDate": "2026-12-16",
-   "files": 11576
+   "lastDate": "2026-12-17",
+   "files": 11581
   },
   "SOLN": {
-   "lastDate": "2026-12-16",
-   "files": 571
+   "lastDate": "2026-12-17",
+   "files": 581
   },
   "SONE": {
-   "lastDate": "2026-12-16",
-   "files": 11781
+   "lastDate": "2026-12-17",
+   "files": 11786
   },
   "SRSR": {
-   "lastDate": "2026-12-08",
-   "files": 7271
+   "lastDate": "2026-12-09",
+   "files": 7276
   },
   "SUAM": {
    "lastDate": "2026-11-01",
@@ -627,8 +627,8 @@
    "files": 10022
   },
   "SVDC": {
-   "lastDate": "2026-12-16",
-   "files": 5501
+   "lastDate": "2026-12-17",
+   "files": 5506
   },
   "SVNA": {
    "lastDate": "2026-11-01",
@@ -639,8 +639,8 @@
    "files": 835
   },
   "TARZ": {
-   "lastDate": "2026-12-16",
-   "files": 10993
+   "lastDate": "2026-12-17",
+   "files": 10998
   },
   "TCOA": {
    "lastDate": "2026-12-16",
@@ -667,40 +667,40 @@
    "files": 6651
   },
   "TRDA": {
-   "lastDate": "2026-12-16",
-   "files": 8985
+   "lastDate": "2026-12-17",
+   "files": 8990
   },
   "TUMC": {
-   "lastDate": "2026-12-16",
-   "files": 8179
+   "lastDate": "2026-12-17",
+   "files": 8184
   },
   "TUNA": {
-   "lastDate": "2026-12-16",
-   "files": 26952
+   "lastDate": "2026-12-17",
+   "files": 26957
   },
   "TUQU": {
-   "lastDate": "2026-12-16",
-   "files": 10453
+   "lastDate": "2026-12-17",
+   "files": 10458
   },
   "UDAP": {
    "lastDate": "2026-10-30",
    "files": 4721
   },
   "UIBE": {
-   "lastDate": "2026-12-16",
-   "files": 4587
+   "lastDate": "2026-12-17",
+   "files": 4592
   },
   "UNCA": {
    "lastDate": "2026-07-20",
    "files": 6463
   },
   "UNGU": {
-   "lastDate": "2026-12-16",
-   "files": 1867
+   "lastDate": "2026-12-17",
+   "files": 1877
   },
   "UNIO": {
-   "lastDate": "2026-12-16",
-   "files": 3022
+   "lastDate": "2026-12-17",
+   "files": 3027
   },
   "UNME": {
    "lastDate": "2026-10-30",
@@ -711,16 +711,16 @@
    "files": 1080
   },
   "URTE": {
-   "lastDate": "2026-12-16",
-   "files": 1902
+   "lastDate": "2026-12-17",
+   "files": 1912
   },
   "UWAS": {
    "lastDate": "2026-12-16",
    "files": 3694
   },
   "VALL": {
-   "lastDate": "2026-12-16",
-   "files": 20515
+   "lastDate": "2026-12-17",
+   "files": 20520
   },
   "VAUC": {
    "lastDate": "2026-06-02",
@@ -751,12 +751,12 @@
    "files": 3925
   },
   "VHER": {
-   "lastDate": "2026-12-16",
-   "files": 5510
+   "lastDate": "2026-12-17",
+   "files": 5515
   },
   "VLEN": {
-   "lastDate": "2026-12-16",
-   "files": 4495
+   "lastDate": "2026-12-17",
+   "files": 4500
   },
   "VMAG": {
    "lastDate": "2026-10-30",
@@ -815,20 +815,20 @@
    "files": 4106
   },
   "YARU": {
-   "lastDate": "2026-12-16",
-   "files": 3407
+   "lastDate": "2026-12-17",
+   "files": 3412
   },
   "YOPA": {
-   "lastDate": "2026-12-16",
-   "files": 11874
+   "lastDate": "2026-12-17",
+   "files": 11879
   },
   "ZARZ": {
-   "lastDate": "2026-12-16",
-   "files": 23126
+   "lastDate": "2026-12-17",
+   "files": 23131
   },
   "ZBNO": {
-   "lastDate": "2026-12-16",
-   "files": 7653
+   "lastDate": "2026-12-17",
+   "files": 7658
   }
  }
 }
